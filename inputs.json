@@ -1,0 +1,36 @@
+{
+  "shift_min": 720,
+  "report_share_pct": {
+    "waiting for loading": 1.6, "shift change": 1.9, "meal break": 0.7,
+    "stop while empty": 0.0, "refuelling and waiting for it": 0.4,
+    "personal needs": 1.0, "waiting at the dump": 0.0,
+    "blasting, weather, no access": 0.9, "cause not given": 3.3, "other": 15.4
+  },
+  "time_study_share_pct": {
+    "waiting for loading": 12.5, "shift change": 2.8, "meal break": 1.8,
+    "stop while empty": 1.5, "refuelling and waiting for it": 1.6,
+    "personal needs": 0.4, "waiting at the dump": 0.2, "other": 1.7
+  },
+  "time_study_total_stops_pct": 23.5,
+  "cycle_min": {
+    "all 12 studies": {
+      "empty travel": 4.66, "spotting": 0.87, "loading": 3.65,
+      "loaded travel": 7.41, "dump manoeuvre": 0.48, "dumping": 0.70,
+      "queue at shovel": 4.63, "stop while empty": 1.06, "wait at dump": 0.38,
+      "net working time pct": 76.5, "queue share pct": 12.5
+    },
+    "subset of 7 studies": {
+      "empty travel": 5.00, "spotting": 0.90, "loading": 3.09,
+      "loaded travel": 7.45, "dump manoeuvre": 0.44, "dumping": 0.66,
+      "queue at shovel": 4.98, "stop while empty": 0.17, "wait at dump": 0.54,
+      "net working time pct": 77.4, "queue share pct": 14.1
+    }
+  },
+  "trucks_per_shovel_by_level": {
+    "upper": [3, 3, 4, 4, 4],
+    "middle": [3, 2, 3, 4],
+    "lower": [2, 3, 2, 4, 2, 3, 3, 4, 4]
+  },
+  "fleet_truck_hours_jan_aug": 320000,
+  "days_jan_aug": 243
+}

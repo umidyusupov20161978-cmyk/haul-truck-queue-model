@@ -1,0 +1,33 @@
+NumPy 2.5.3, PCG64, seed 2026, 60 shifts per row
+recall and precision: mean and standard deviation over shifts, %, queues of 1 min and more
+error and true queue: min per truck and shift; UNKNOWN: % of truck time
+
+== 3 trucks
+base case                                               recall  99.3 ( 1.4)  precision  92.2 ( 3.8)  error   3.0  true  43.1  UNKNOWN  0.0
+base case, UNKNOWN switched off                         recall  99.3 ( 1.4)  precision  92.2 ( 3.8)  error   3.0  true  43.1  UNKNOWN  0.0
+positions every 10 s                                    recall 100.0 ( 0.3)  precision  92.9 ( 3.6)  error   2.5  true  43.5  UNKNOWN  0.0
+positions every 60 s                                    recall  89.9 ( 5.0)  precision  81.4 ( 5.7)  error   2.7  true  41.8  UNKNOWN  0.1
+signal lost for 3-15 min, twice per shift               recall  94.5 ( 4.2)  precision  92.3 ( 3.9)  error   2.7  true  44.9  UNKNOWN  2.2
+the same, UNKNOWN switched off                          recall  95.1 ( 4.1)  precision  92.0 ( 4.0)  error   2.7  true  44.9  UNKNOWN  0.0
+next truck waits on the loading spot in 10% of cycles   recall  89.9 ( 4.3)  precision  91.5 ( 4.1)  error   3.6  true  43.1  UNKNOWN  1.0
+the same, UNKNOWN switched off                          recall  89.9 ( 4.3)  precision  91.5 ( 4.1)  error   3.6  true  43.1  UNKNOWN  0.0
+lost signal and occupied spot together                  recall  85.9 ( 6.2)  precision  91.8 ( 4.1)  error   4.8  true  44.9  UNKNOWN  3.1
+both, UNKNOWN switched off                              recall  86.5 ( 6.4)  precision  91.5 ( 4.2)  error   4.6  true  44.9  UNKNOWN  0.0
+position error 10 m                                     recall  92.7 ( 4.9)  precision  92.3 ( 3.9)  error   2.9  true  43.1  UNKNOWN  0.3
+queue at 35 m instead of 45 m                           recall  98.3 ( 2.4)  precision  92.1 ( 3.8)  error   2.8  true  43.1  UNKNOWN  0.3
+high variability of durations                           recall  99.1 ( 1.3)  precision  93.2 ( 3.6)  error   2.8  true  55.8  UNKNOWN  0.0
+
+== 4 trucks
+base case                                               recall  99.0 ( 0.9)  precision  93.9 ( 2.3)  error   3.5  true  83.5  UNKNOWN  0.0
+base case, UNKNOWN switched off                         recall  99.0 ( 0.9)  precision  93.9 ( 2.3)  error   3.5  true  83.5  UNKNOWN  0.0
+positions every 10 s                                    recall  99.9 ( 0.3)  precision  94.1 ( 2.4)  error   3.6  true  83.9  UNKNOWN  0.0
+positions every 60 s                                    recall  90.4 ( 3.1)  precision  86.6 ( 3.4)  error   3.6  true  85.1  UNKNOWN  0.2
+signal lost for 3-15 min, twice per shift               recall  94.3 ( 2.7)  precision  93.8 ( 2.3)  error   4.3  true  83.3  UNKNOWN  2.3
+the same, UNKNOWN switched off                          recall  94.9 ( 2.9)  precision  93.1 ( 2.5)  error   4.4  true  83.3  UNKNOWN  0.0
+next truck waits on the loading spot in 10% of cycles   recall  89.6 ( 3.3)  precision  93.4 ( 2.5)  error   6.2  true  83.5  UNKNOWN  1.8
+the same, UNKNOWN switched off                          recall  89.6 ( 3.3)  precision  93.4 ( 2.5)  error   6.2  true  83.5  UNKNOWN  0.0
+lost signal and occupied spot together                  recall  85.8 ( 4.3)  precision  93.3 ( 2.6)  error   8.4  true  83.3  UNKNOWN  4.0
+both, UNKNOWN switched off                              recall  86.3 ( 4.4)  precision  92.6 ( 2.8)  error   7.9  true  83.3  UNKNOWN  0.0
+position error 10 m                                     recall  93.0 ( 2.9)  precision  93.9 ( 2.3)  error   4.0  true  83.5  UNKNOWN  0.5
+queue at 35 m instead of 45 m                           recall  98.1 ( 1.5)  precision  93.9 ( 2.3)  error   3.3  true  83.5  UNKNOWN  0.6
+high variability of durations                           recall  98.6 ( 1.3)  precision  94.6 ( 2.3)  error   3.0  true 104.1  UNKNOWN  0.0
